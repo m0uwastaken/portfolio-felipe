@@ -1,6 +1,6 @@
 # portfolio-felipe
 
-Portfolio personal: https://portfolio-felipe.bbiagetti0.workers.dev/
+Portfolio personal: https://m0uwastaken.github.io/
 
 Página estática (HTML + CSS + un poco de JS), sin frameworks. Castellano e inglés en el mismo HTML: el botón ES/EN cambia de idioma, y `?lang=en` abre directamente en inglés.
 
