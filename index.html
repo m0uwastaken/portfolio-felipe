@@ -19,7 +19,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/site.css" />
   <script src="/js/site.js"></script>
   <script type="application/ld+json">
@@ -46,39 +46,40 @@
       <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
     </defs>
   </svg>
-  <header class="top">
-    <div class="wrap">
+  <div class="layout">
+    <aside class="side">
       <a class="me" href="#">Felipe Cami Biagetti</a>
-      <nav class="nav" aria-label="Secciones">
+      <nav class="index" aria-label="Secciones">
         <a href="#experiencia"><span data-l="es">Experiencia</span><span data-l="en">Experience</span></a>
         <a href="#homelab">Homelab</a>
         <a href="#incidencias"><span data-l="es">Incidencias</span><span data-l="en">Incidents</span></a>
         <a href="#herramientas"><span data-l="es">Herramientas</span><span data-l="en">Tools</span></a>
+        <a href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
       </nav>
+      <div class="side-links">
+        <a href="/cv/CV_Felipe_Cami_ES.pdf" data-l="es" download>CV (PDF)</a><a href="/cv/CV_Felipe_Cami_EN.pdf" data-l="en" download>CV (PDF)</a>
+        <a href="https://www.linkedin.com/in/felipe-cami-biagetti-6b9229255/" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/m0uwastaken" rel="noopener">GitHub</a>
+      </div>
       <div class="tools">
         <button id="btn-lang" type="button">EN</button>
         <button id="btn-theme" type="button" aria-label="Tema claro u oscuro">◐</button>
       </div>
-    </div>
-  </header>
+    </aside>
 
-  <main>
-    <div class="hero">
-      <div class="wrap">
-        <div>
-          <h1>Felipe Cami Biagetti</h1>
-          <p class="role"><span data-l="es">Técnico de sistemas y soporte IT</span><span data-l="en">IT Support &amp; Systems Technician</span></p>
-          <p class="pitch" data-l="es">Trabajo en soporte técnico y administro un servidor Linux en casa: un Dell OptiPlex reciclado con 41 contenedores del que depende la red de toda la familia. Aquí explico cómo está montado, cómo lo vigilo y qué hice cuando falló.</p>
-          <p class="pitch" data-l="en">I work in technical support and run a Linux server at home: a recycled Dell OptiPlex with 41 containers that my whole family’s network depends on. Here I explain how it is built, how I monitor it and what I did when it failed.</p>
-          <p class="looking" data-l="es">Busco puesto de <strong>soporte N2 o sysadmin junior</strong>, en remoto o híbrido (Barcelona).</p>
-          <p class="looking" data-l="en">Looking for a <strong>Tier 2 support or junior sysadmin</strong> role, remote or hybrid (Barcelona).</p>
-          <div class="actions">
-            <a class="btn primary" href="/cv/CV_Felipe_Cami_ES.pdf" data-l="es" download><svg><use href="#i-down"/></svg>Descargar CV</a>
-            <a class="btn primary" href="/cv/CV_Felipe_Cami_EN.pdf" data-l="en" download><svg><use href="#i-down"/></svg>Download CV</a>
-            <a class="btn" href="https://www.linkedin.com/in/felipe-cami-biagetti-6b9229255/" rel="noopener"><svg><use href="#i-in"/></svg>LinkedIn</a>
-            <a class="btn" href="https://github.com/m0uwastaken" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
-            <a class="mail" href="mailto:bbiagetti0@gmail.com">bbiagetti0@gmail.com</a>
-          </div>
+    <main class="content">
+      <header class="intro">
+        <p class="kicker" data-l="es">Barcelona · remoto o híbrido · ASIR · CPTS · inglés C1</p>
+        <p class="kicker" data-l="en">Barcelona · remote or hybrid · ASIR · CPTS · English C1</p>
+        <h1>Felipe Cami Biagetti</h1>
+        <p class="role" data-l="es">Técnico de sistemas y soporte IT. Busco puesto de <strong>soporte N2 o sysadmin junior</strong>.</p>
+        <p class="role" data-l="en">IT support and systems technician. Looking for a <strong>Tier 2 support or junior sysadmin</strong> role.</p>
+        <p class="pitch" data-l="es">Ahora resuelvo y escalo incidencias de fibra en primera línea. Fuera del trabajo administro un servidor Linux con 41 contenedores del que depende la red de mi casa: DNS y DHCP, copias cifradas, monitorización con avisos al móvil. Esta página documenta cómo está montado y qué hice cuando falló.</p>
+        <p class="pitch" data-l="en">I currently solve and escalate fibre incidents at first line. Outside work I run a Linux server with 41 containers that my home network depends on: DNS and DHCP, encrypted backups, monitoring with phone alerts. This page documents how it is built and what I did when it failed.</p>
+        <div class="actions">
+          <a class="btn primary" href="/cv/CV_Felipe_Cami_ES.pdf" data-l="es" download><svg><use href="#i-down"/></svg>Descargar CV</a>
+          <a class="btn primary" href="/cv/CV_Felipe_Cami_EN.pdf" data-l="en" download><svg><use href="#i-down"/></svg>Download CV</a>
+          <a class="btn" href="mailto:bbiagetti0@gmail.com"><svg><use href="#i-mail"/></svg>bbiagetti0@gmail.com</a>
         </div>
         <figure>
 <pre class="term wrapline" aria-label="Comandos ejecutados en el servidor"><span class="p">$ docker ps -q | wc -l</span>
@@ -92,11 +93,9 @@ Size  Used Avail Use%
           <figcaption data-l="es">Salida real del servidor, 9 de diciembre de 2026.</figcaption>
           <figcaption data-l="en">Real output from the server, 9 December 2026.</figcaption>
         </figure>
-      </div>
-    </div>
-
+      </header>
     <section id="experiencia">
-      <div class="wrap">
+      <div>
         <h2 data-l="es">Experiencia</h2>
         <h2 data-l="en">Experience</h2>
         <dl class="cv">
@@ -158,9 +157,8 @@ Size  Used Avail Use%
         </dl>
       </div>
     </section>
-
     <section id="homelab">
-      <div class="wrap">
+      <div>
         <h2 data-l="es">El homelab</h2>
         <h2 data-l="en">The homelab</h2>
         <div class="prose lead">
@@ -331,9 +329,8 @@ Size  Used Avail Use%
         <p class="prose" style="margin-top:28px"><a href="https://github.com/m0uwastaken/homelab" rel="noopener"><span data-l="es">Repositorio del homelab en GitHub</span><span data-l="en">Homelab repository on GitHub</span></a></p>
       </div>
     </section>
-
     <section id="incidencias">
-      <div class="wrap">
+      <div>
         <h2 data-l="es">Incidencias que he resuelto</h2>
         <h2 data-l="en">Incidents I have solved</h2>
         <p class="prose lead" data-l="es">Apunto cada incidencia con su fecha, la causa y lo que cambié. Estas son cuatro de las que más aprendí.</p>
@@ -377,9 +374,8 @@ Size  Used Avail Use%
         </article>
       </div>
     </section>
-
     <section id="herramientas">
-      <div class="wrap">
+      <div>
         <h2 data-l="es">Herramientas propias</h2>
         <h2 data-l="en">My own tools</h2>
         <p class="prose lead" data-l="es">Servicios en Python que corren en el servidor, cada uno en su contenedor y con su interfaz web. Están publicados en GitHub.</p>
@@ -395,10 +391,8 @@ Size  Used Avail Use%
         <p class="prose" data-l="en">Combines a Spanish audio track with the best available video, without re-encoding. It measures the offset between tracks, corrects speed and drift, and checks the result before replacing anything. It never modifies an existing file: it writes a temporary one, renames it and keeps the original in a recycle bin for undo.</p>
       </div>
     </section>
-
-
     <section id="contacto">
-      <div class="wrap">
+      <div>
         <h2 data-l="es">Contacto</h2>
         <h2 data-l="en">Contact</h2>
         <p class="prose lead" data-l="es">Si buscáis a alguien para soporte N2 o sistemas, escríbeme por correo o por LinkedIn.</p>
@@ -411,14 +405,10 @@ Size  Used Avail Use%
         </div>
       </div>
     </section>
-  </main>
 
-  <footer>
-    <div class="wrap">
-      <span>Felipe Cami Biagetti · Barcelona</span>
-      <span>2026</span>
-    </div>
-  </footer>
+      <footer>Felipe Cami Biagetti · Barcelona · 2026</footer>
+    </main>
+  </div>
 
   <dialog class="viewer" id="viewer"><button type="button"><span data-l="es">Cerrar</span><span data-l="en">Close</span></button><img alt="" /></dialog>
 </body>
