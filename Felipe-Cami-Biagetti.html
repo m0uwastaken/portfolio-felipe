@@ -819,9 +819,9 @@ Size  Used Avail Use%
                 <div class="node outer">SSD + NVMe<small data-l="es">HDD de 10 TB</small><small data-l="en">10 TB HDD</small></div>
               </div>
               <div class="flow out backup">
-                <div class="node inner">restic<small data-l="es">Copias diarias cifradas</small><small data-l="en">Daily encrypted backups</small></div>
+                <div class="node inner"><span data-l="es">Copias diarias</span><span data-l="en">Daily backups</span><small data-l="es">restic cifra la de la nube</small><small data-l="en">restic encrypts the cloud copy</small></div>
                 <span class="wire" aria-hidden="true"></span>
-                <div class="node outer"><span data-l="es">Disco USB</span><span data-l="en">USB drive</span><small>Google Drive</small></div>
+                <div class="node outer"><span data-l="es">Disco USB</span><span data-l="en">USB drive</span><small data-l="es">Google Drive: configuraciones</small><small data-l="en">Google Drive: configurations</small></div>
               </div>
               <div class="flow out notify">
                 <div class="node inner"><span data-l="es">Beszel + vigía</span><span data-l="en">Beszel + watchdog</span><small>Bash · systemd</small></div>
@@ -859,8 +859,10 @@ Size  Used Avail Use%
             <p data-l="en">SSH only accepts keys. I keep secrets outside the repository with <code>600</code> permissions. Services that only query Docker use a read-only proxy.</p>
             <h3 data-l="es">Dónde guardo los datos</h3>
             <h3 data-l="en">Where the data lives</h3>
-            <p data-l="es">El sistema está en un SSD. Uso un NVMe para fotos y archivos y un disco de 10 TB para la biblioteca multimedia. Cada día, restic cifra las copias y las guarda en un disco USB y en Google Drive.</p>
-            <p data-l="en">The system runs on an SSD. I use an NVMe drive for photos and files, and a 10 TB disk for my media library. Every day, restic encrypts backups and stores them on a USB drive and in Google Drive.</p>
+            <p data-l="es">El sistema está en un SSD. Las bases de datos de las fotos y los archivos van en un NVMe. Las fotos, los archivos y la biblioteca multimedia están en un disco de 10 TB.</p>
+            <p data-l="es">Cada día copio las configuraciones, las fotos y los archivos en un disco USB. Además, restic cifra la copia de las configuraciones y la sube a Google Drive.</p>
+            <p data-l="en">The system runs on an SSD. The photo and file databases sit on an NVMe drive. The photos, files and media library are on a 10 TB disk.</p>
+            <p data-l="en">Every day I back up configurations, photos and files to a USB drive. restic also encrypts the configuration backup and uploads it to Google Drive.</p>
             <p data-l="es">Vigilo la salud de los discos con SMART. Una de esas pruebas fue la que me llevó a <a href="#smart">retirar un disco de copias</a>.</p>
             <p data-l="en">I monitor drive health with SMART. One of those tests prompted me to <a href="#smart">replace a backup disk</a>.</p>
             <h3 data-l="es">Qué corre en Docker</h3>
@@ -1013,11 +1015,11 @@ Size  Used Avail Use%
         </div>
         <div class="prose" data-l="es">
           <p>La prueba SMART larga se detuvo al 50 % con un error de lectura. Había <strong>11 sectores pendientes</strong>.</p>
-          <p>Intenté leer el sector afectado manualmente para confirmar el fallo. Retiré el disco y lo sustituí. Las copias también estaban en Google Drive.</p>
+          <p>Intenté leer el sector afectado manualmente para confirmar el fallo. Retiré el disco y lo sustituí. La copia de las configuraciones también estaba en Google Drive.</p>
         </div>
         <div class="prose" data-l="en">
           <p>The extended SMART test stopped halfway through with a read error. The disk reported <strong>11 pending sectors</strong>.</p>
-          <p>I tried reading the affected sector manually to confirm the fault, then retired and replaced the drive. The backups were also stored in Google Drive.</p>
+          <p>I tried reading the affected sector manually to confirm the fault, then retired and replaced the drive. The configuration backup was also stored in Google Drive.</p>
         </div>
       </article>
     </section>
