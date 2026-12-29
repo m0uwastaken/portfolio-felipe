@@ -1,413 +1,478 @@
 <!doctype html>
-<html lang="es" data-title-es="Felipe Cami Biagetti · Técnico de sistemas y soporte IT" data-title-en="Felipe Cami Biagetti · IT Support & Systems Technician">
+<html lang="es" data-title-es="Felipe Cami Biagetti · Soporte IT y sistemas en Barcelona" data-title-en="Felipe Cami Biagetti · IT support and systems in Barcelona">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Felipe Cami Biagetti · Técnico de sistemas y soporte IT</title>
-  <meta name="description" content="Técnico de soporte IT en Barcelona. Administro un servidor Linux con 41 contenedores: DNS y DHCP de la casa, copias cifradas, monitorización con avisos al móvil. Busco soporte N2 o sysadmin junior, en remoto o híbrido." />
-  <meta name="author" content="Felipe Cami Biagetti" />
-  <link rel="canonical" href="https://m0uwastaken.github.io/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Felipe Cami Biagetti · Técnico de sistemas y soporte IT" />
-  <meta property="og:description" content="Linux, redes y Docker. Cómo monto y mantengo un servidor con 41 contenedores, cómo lo vigilo y qué hice cuando falló." />
-  <meta property="og:url" content="https://m0uwastaken.github.io/" />
-  <meta property="og:image" content="https://m0uwastaken.github.io/img/og.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#1f5c99" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/site.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe Cami Biagetti · Soporte IT y sistemas en Barcelona</title>
+  <meta name="description" content="Técnico de soporte N1 en Barcelona. Busco un puesto de soporte N2 o sysadmin junior, en remoto o híbrido. Mi experiencia, el servidor Linux que administro en casa y cuatro incidencias resueltas.">
+  <meta name="author" content="Felipe Cami Biagetti">
+  <link rel="canonical" href="https://m0uwastaken.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Felipe Cami Biagetti · Soporte IT y sistemas">
+  <meta property="og:description" content="De las incidencias de fibra en soporte N1 a la administración de mi propio servidor Linux con 41 contenedores.">
+  <meta property="og:url" content="https://m0uwastaken.github.io/">
+  <meta property="og:image" content="https://m0uwastaken.github.io/img/og.png">
+  <meta property="og:image:alt" content="Felipe Cami Biagetti, soporte IT y sistemas en Barcelona">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f8f8f5">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="/css/site.css">
   <script src="/js/site.js"></script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Felipe Cami Biagetti","jobTitle":"Técnico de sistemas y soporte IT",
-   "address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"},"email":"mailto:bbiagetti0@gmail.com",
-   "url":"https://m0uwastaken.github.io/",
-   "sameAs":["https://www.linkedin.com/in/felipe-cami-biagetti-6b9229255/","https://github.com/m0uwastaken"],
-   "knowsAbout":["Linux","Docker","Redes","DNS","DHCP","Active Directory","Copias de seguridad","Monitorización","Bash","Python"]}
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Felipe Cami Biagetti",
+    "jobTitle": "Técnico de soporte N1",
+    "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES"},
+    "email": "mailto:bbiagetti0@gmail.com",
+    "url": "https://m0uwastaken.github.io/",
+    "sameAs": ["https://www.linkedin.com/in/felipe-cami-biagetti-6b9229255/", "https://github.com/m0uwastaken"],
+    "knowsAbout": ["Linux", "Docker", "Redes", "DNS", "DHCP", "Active Directory", "Copias de seguridad", "Monitorización", "Bash", "Python"]
+  }
   </script>
 </head>
-<body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<body id="inicio">
+  <svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
-      <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.06c.53-1 1.83-1.8 3.37-1.8 3.6 0 4.27 2.27 4.27 5.2v6.1h-4v-5.4c0-1.3-.03-2.97-1.8-2.97-1.82 0-2.1 1.42-2.1 2.88v5.5h-4z"/></symbol>
-      <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
-      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
-      <symbol id="i-net" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5l-5.5 5.5M12 11.5l5.5 5.5"/></symbol>
-      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.3 9.2-7 10-3.7-.8-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
-      <symbol id="i-disk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
-      <symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></symbol>
-      <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
-      <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></symbol>
-      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2.5V15m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+      <symbol id="i-in" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path fill-rule="evenodd" d="M4 1.8h16a2.1 2.1 0 0 1 2.2 2.1v16.2a2.1 2.1 0 0 1-2.2 2.1H4a2.1 2.1 0 0 1-2.2-2.1V3.9A2.1 2.1 0 0 1 4 1.8ZM5 9.5h2.9v9.4H5zm1.45-4.7a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zm3.5 4.7h2.8v1.3h.04c.4-.7 1.35-1.6 2.8-1.6 3 0 3.55 1.95 3.55 4.55v5.15h-2.95v-4.57c0-1.1-.01-2.5-1.52-2.5-1.52 0-1.76 1.2-1.76 2.42v4.65H9.95Z"/></symbol>
+      <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5 .09 .68-.22 .68-.48v-1.7c-2.78 .6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62 .07-.6 .07-.6 1 .07 1.53 1.03 1.53 1.03 .9 1.52 2.34 1.08 2.91 .83 .09-.65 .35-1.09 .63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.1 .39-1.99 1.03-2.69-.1-.25-.45-1.27 .1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02 .55 1.38 .2 2.4 .1 2.65 .64 .7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.93 .36 .31 .68 .92 .68 1.85v2.74c0 .27 .18 .58 .69 .48A10 10 0 0 0 12 2z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 11.6-7.5 11.6S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14.2a9.1 9.1 0 0 1-11-11 9.2 9.2 0 1 0 11 11Z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1.5v3m0 15v3M1.5 12h3m15 0h3M4.6 4.6l2 2m10.8 10.8 2 2m0-14.8-2 2M6.6 17.4l-2 2"/></symbol>
+      <symbol id="i-enlarge" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+      <symbol id="i-prompt" viewBox="0 0 24 24"><path d="m3 5 7 7-7 7m10 0h8"/></symbol>
     </defs>
   </svg>
-  <header class="top">
-    <div class="wrap">
-      <a class="me" href="#">Felipe Cami Biagetti</a>
-      <nav class="nav" aria-label="Secciones">
+
+  <a class="skip" href="#perfil"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+  <header class="masthead">
+    <div class="wrap mast">
+      <a class="brand" href="#inicio"><img src="/favicon.svg" width="32" height="32" alt="">m0uwastaken</a>
+      <nav id="nav" data-aria-en="Sections" aria-label="Secciones">
         <a href="#experiencia"><span data-l="es">Experiencia</span><span data-l="en">Experience</span></a>
         <a href="#homelab">Homelab</a>
         <a href="#incidencias"><span data-l="es">Incidencias</span><span data-l="en">Incidents</span></a>
         <a href="#herramientas"><span data-l="es">Herramientas</span><span data-l="en">Tools</span></a>
+        <a href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
       </nav>
-      <div class="tools">
-        <button id="btn-lang" type="button">EN</button>
-        <button id="btn-theme" type="button" aria-label="Tema claro u oscuro">◐</button>
+      <div class="settings">
+        <div class="languages" role="group" aria-label="Idioma" data-aria-en="Language">
+          <button type="button" lang="es" data-lang="es" aria-label="Español" aria-pressed="true">ES</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <button id="btn-theme" type="button" aria-label="Tema oscuro" data-aria-en="Dark mode" aria-pressed="false">
+          <svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <button id="menu" type="button" aria-label="Menú" data-aria-en="Menu" aria-expanded="false" aria-controls="nav">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg>
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <main>
-    <div class="hero">
-      <div class="wrap">
-        <div>
-          <h1>Felipe Cami Biagetti</h1>
-          <p class="role"><span data-l="es">Técnico de sistemas y soporte IT</span><span data-l="en">IT Support &amp; Systems Technician</span></p>
-          <p class="pitch" data-l="es">Trabajo en soporte técnico y administro un servidor Linux en casa: un Dell OptiPlex reciclado con 41 contenedores del que depende la red de toda la familia. Aquí explico cómo está montado, cómo lo vigilo y qué hice cuando falló.</p>
-          <p class="pitch" data-l="en">I work in technical support and run a Linux server at home: a recycled Dell OptiPlex with 41 containers that my whole family’s network depends on. Here I explain how it is built, how I monitor it and what I did when it failed.</p>
-          <p class="looking" data-l="es">Busco puesto de <strong>soporte N2 o sysadmin junior</strong>, en remoto o híbrido (Barcelona).</p>
-          <p class="looking" data-l="en">Looking for a <strong>Tier 2 support or junior sysadmin</strong> role, remote or hybrid (Barcelona).</p>
+  <main id="perfil">
+    <div class="wrap cover">
+      <div class="intro">
+        <div class="identity">
+          <h1>Felipe<br>Cami Biagetti</h1>
+          <p class="role">
+            <span data-l="es">Técnico de soporte N1</span><span data-l="en">Tier 1 IT Support<span class="long-role"> Technician</span></span>
+            <span class="place"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Barcelona</span>
+          </p>
+          <p class="pitch" data-l="es">Busco un puesto de <strong>soporte N2 o sysadmin junior</strong>, en remoto o híbrido.</p>
+          <p class="pitch" data-l="en">I’m looking for a remote or hybrid role in <strong>Tier 2 support</strong> or as a <strong>junior sysadmin</strong>.</p>
+          <p class="quals"><span data-l="es">FP ASIR</span><span data-l="en">ASIR<span class="long-role"> diploma</span></span> <b>·</b> CPTS <b>·</b> <span data-l="es">Inglés C1</span><span data-l="en">C1 English</span></p>
           <div class="actions">
-            <a class="btn primary" href="/cv/CV_Felipe_Cami_ES.pdf" data-l="es" download><svg><use href="#i-down"/></svg>Descargar CV</a>
-            <a class="btn primary" href="/cv/CV_Felipe_Cami_EN.pdf" data-l="en" download><svg><use href="#i-down"/></svg>Download CV</a>
-            <a class="btn" href="https://www.linkedin.com/in/felipe-cami-biagetti-6b9229255/" rel="noopener"><svg><use href="#i-in"/></svg>LinkedIn</a>
-            <a class="btn" href="https://github.com/m0uwastaken" rel="noopener"><svg><use href="#i-gh"/></svg>GitHub</a>
-            <a class="mail" href="mailto:bbiagetti0@gmail.com">bbiagetti0@gmail.com</a>
+            <a class="button" href="/cv/CV_Felipe_Cami_ES.pdf" data-l="es" download="CV_Felipe_Cami_ES.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Descargar CV</a>
+            <a class="button" href="/cv/CV_Felipe_Cami_EN.pdf" data-l="en" download="CV_Felipe_Cami_EN.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
+            <a href="https://www.linkedin.com/in/felipe-cami-biagetti-6b9229255/"><svg class="icon" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a>
+            <a href="https://github.com/m0uwastaken"><svg class="icon" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a>
           </div>
         </div>
-        <figure>
-<pre class="term wrapline" aria-label="Comandos ejecutados en el servidor"><span class="p">$ docker ps -q | wc -l</span>
+
+        <!-- Vista esquemática del equipo. Las llamadas no dependen de la imagen para cambiar de idioma. -->
+        <figure class="machine">
+          <img src="/img/optiplex.svg" width="600" height="460" alt="Dibujo esquemático del Dell OptiPlex que reutilicé como servidor." data-alt-en="Schematic drawing of the Dell OptiPlex I repurposed as a home server." fetchpriority="high">
+          <svg viewBox="0 0 600 460" class="callouts" aria-hidden="true">
+            <path class="guide" d="M2 8h12M8 2v12m578-6h12m-6-6v12M2 452h12m-6-6v12m578-6h12m-6-6v12"/>
+            <path class="leader" d="M27 81h119l54 54M360 206l48-48h179"/>
+            <circle cx="200" cy="135" r="4.5"/><circle cx="360" cy="206" r="4.5"/>
+          </svg>
+          <figcaption>
+            <span class="hardware">Dell OptiPlex</span>
+            <span class="os">Ubuntu Server</span>
+            <span class="count" data-l="es">41 contenedores</span><span class="count" data-l="en">41 containers</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <figure class="console">
+        <figcaption>
+          <h2><svg class="icon" aria-hidden="true"><use href="#i-prompt"/></svg><span data-l="es">Mi servidor en casa</span><span data-l="en">My home server</span></h2>
+          <p data-l="es">Este OptiPlex reciclado gestiona el DNS y el DHCP de toda la casa. Si el disco de copias se desconecta, recibo un aviso en el móvil.</p>
+          <p data-l="en">This repurposed OptiPlex handles DNS and DHCP for the whole house. If the backup drive disconnects, I get an alert on my phone.</p>
+          <a href="#homelab"><span data-l="es">Ver el homelab</span><span data-l="en">Explore the homelab</span></a>
+        </figcaption>
+        <div class="transcript">
+          <pre role="region" aria-label="Salida del servidor con las rutas ocultas" data-aria-en="Server output with paths redacted"><code><span class="cmd"><b>$</b> docker ps -q | wc -l</span>
 41
-<span class="p">$ df -h --output=size,used,avail,pcent /srv/data</span>
+<span class="cmd"><b>$</b> df -h --output=size,used,avail,pcent <i>[…]</i></span>
 Size  Used Avail Use%
 9.1T  2.8T  6.4T  31%
-<span class="p">$ grep montaje vigia.log | tail -2 | awk '{print $2,$3,$4}'</span>
-09:31:36 <span class="warn">NUEVO</span> montaje:/srv/copias:
-09:36:47 <span class="ok">RESUELTO</span> montaje:/srv/copias</pre>
-          <figcaption data-l="es">Salida real del servidor, 9 de diciembre de 2026.</figcaption>
-          <figcaption data-l="en">Real output from the server, 9 December 2026.</figcaption>
-        </figure>
-      </div>
+<span class="cmd"><b>$</b> grep montaje vigia.log | tail -2 | awk '{print $2,$3,$4}'</span>
+09:31:36 <strong class="warn">NUEVO</strong> montaje:<i>[…]</i>:
+09:36:47 <strong class="ok">RESUELTO</strong> montaje:<i>[…]</i></code></pre>
+          <p class="source" data-l="es">Salida real del <time datetime="2026-12-09">9 dic 2026</time> · Rutas ocultas</p>
+          <p class="source" data-l="en">Output from <time datetime="2026-12-09">9 Dec 2026</time> · Paths redacted</p>
+        </div>
+      </figure>
     </div>
 
-    <section id="experiencia">
-      <div class="wrap">
-        <h2 data-l="es">Experiencia</h2>
-        <h2 data-l="en">Experience</h2>
-        <dl class="cv">
-          <dt><span data-l="es">mayo 2026 – hoy</span><span data-l="en">May 2026 – now</span></dt>
-          <dd><strong data-l="es">Técnico de Soporte N1</strong><strong data-l="en">Tier 1 Support Technician</strong> · <span class="org" style="display:inline">Sosmatic (Grupo Parlem)</span>
-            <span data-l="es">Incidencias de fibra en tiempo real: diagnóstico de routers, ONT y líneas, detección de averías masivas por zona, escalado a N2/N3 y registro de cada caso en CRM.</span>
-            <span data-l="en">Real-time fibre incidents: diagnosing routers, ONTs and lines, spotting area-wide outages, escalating to Tier 2/3 and logging every case in the CRM.</span></dd>
-          <dt>2025 – 2026</dt>
-          <dd><strong data-l="es">Investigador de seguridad (freelance)</strong><strong data-l="en">Security researcher (freelance)</strong> · <span class="org" style="display:inline">Synack Red Team</span>
-            <span data-l="es">Pruebas de seguridad web sobre activos reales de clientes, en una plataforma privada con acceso por entrevista. Reconocimiento automatizado con scripts propios.</span>
-            <span data-l="en">Web security testing on real client assets, on a private platform with interview-based access. Automated reconnaissance with my own scripts.</span></dd>
-          <dt>2023 – 2024</dt>
-          <dd><strong data-l="es">Técnico de seguridad junior (prácticas)</strong><strong data-l="en">Junior security technician (internship)</strong> · <span class="org" style="display:inline">Wise Security Global</span>
-            <span data-l="es">Auditorías de Windows, Active Directory y Linux, pruebas de aplicaciones web con su informe y helpdesk interno.</span>
-            <span data-l="en">Windows, Active Directory and Linux assessments, web application testing with reports, and internal help desk.</span></dd>
-          <dt>2021 – 2022</dt>
-          <dd><strong data-l="es">Técnico informático (prácticas)</strong><strong data-l="en">IT technician (internship)</strong> · <span class="org" style="display:inline">Hospital Sant Rafael</span>
-            <span data-l="es">Usuarios en Active Directory, redes LAN y VLAN, equipos Windows e incidencias con ticketing.</span>
-            <span data-l="en">Active Directory users, LAN and VLAN networks, Windows workstations and ticketed incidents.</span></dd>
-        </dl>
-
-        <h3 data-l="es" style="margin-top:20px">Habilidades</h3>
-        <h3 data-l="en" style="margin-top:20px">Skills</h3>
-        <dl class="skills">
-          <dt data-l="es">Sistemas</dt><dt data-l="en">Systems</dt>
-          <dd data-l="es">Ubuntu Server, systemd, Windows, Active Directory, Microsoft 365, virtualización</dd>
-          <dd data-l="en">Ubuntu Server, systemd, Windows, Active Directory, Microsoft 365, virtualisation</dd>
-          <dt data-l="es">Contenedores y scripts</dt><dt data-l="en">Containers and scripting</dt>
-          <dd>Docker, Docker Compose, Bash, Python, Git, REST APIs</dd>
-          <dt data-l="es">Redes</dt><dt data-l="en">Networking</dt>
-          <dd data-l="es">TCP/IP, DNS, DHCP, LAN/VLAN, VPN (Tailscale), proxy inverso (Caddy), firewall (ufw)</dd>
-          <dd data-l="en">TCP/IP, DNS, DHCP, LAN/VLAN, VPN (Tailscale), reverse proxy (Caddy), firewall (ufw)</dd>
-          <dt data-l="es">Operación y soporte</dt><dt data-l="en">Operations and support</dt>
-          <dd data-l="es">Copias con restic, SMART, monitorización y alertas, ticketing/ITSM, escalado N2/N3</dd>
-          <dd data-l="en">restic backups, SMART, monitoring and alerting, ticketing/ITSM, Tier 2/3 escalation</dd>
-          <dt data-l="es">Seguridad</dt><dt data-l="en">Security</dt>
-          <dd data-l="es">CPTS, Burp Suite, Metasploit, CrowdSec; nociones de SIEM (Microsoft Sentinel, KQL)</dd>
-          <dd data-l="en">CPTS, Burp Suite, Metasploit, CrowdSec; SIEM basics (Microsoft Sentinel, KQL)</dd>
-          <dt data-l="es">Idiomas</dt><dt data-l="en">Languages</dt>
-          <dd data-l="es">Castellano y catalán nativos, inglés C1 (Cambridge)</dd>
-          <dd data-l="en">Native Spanish and Catalan, English C1 (Cambridge)</dd>
-        </dl>
-
-        <h3 data-l="es">Formación</h3>
-        <h3 data-l="en">Education</h3>
-        <dl class="cv">
-          <dt>2022 – 2024</dt>
-          <dd><strong data-l="es">FP Grado Superior en ASIR</strong><strong data-l="en">Higher VET Diploma in Network Systems Administration (ASIR)</strong> · <span class="org" style="display:inline">Ciclos Palcam</span>
-            <span>Cisco CCNAv7, CyberOps Associate, Network Security.</span></dd>
-          <dt>2021 – 2022</dt>
-          <dd><strong data-l="es">FP Grado Medio en SMR</strong><strong data-l="en">VET Diploma in Microcomputer Systems and Networks (SMR)</strong> · <span class="org" style="display:inline">Ciclos Palcam</span>
-            <span>Cisco IT Essentials.</span></dd>
-          <dt>2024 – 2025</dt>
-          <dd><strong>CPTS</strong> · <span class="org" style="display:inline">HackTheBox</span>
-            <span data-l="es">Certificación práctica de pentesting. <a href="/cptsnotes.ctb.pdf">Mis apuntes</a> y <a href="/writeups.ctb.pdf">mis writeups</a> (PDF).</span>
-            <span data-l="en">Hands-on penetration testing certification. <a href="/cptsnotes.ctb.pdf">My notes</a> and <a href="/writeups.ctb.pdf">my writeups</a> (PDF).</span></dd>
-          <dt>2024</dt>
-          <dd><strong>Cambridge C1 Advanced</strong></dd>
-        </dl>
+    <section class="wrap block" id="experiencia">
+      <div class="history">
+        <h2><span data-l="es">Experiencia</span><span data-l="en">Experience</span></h2>
+        <ol class="timeline">
+          <li>
+            <div class="job">
+              <h3 data-l="es">Técnico de soporte N1</h3><h3 data-l="en">Tier 1 support technician</h3>
+              <p class="period"><time datetime="2026-05"><span data-l="es">Mayo 2026</span><span data-l="en">May 2026</span></time> – <span data-l="es">hoy</span><span data-l="en">present</span></p>
+            </div>
+            <p class="org">Sosmatic <span>(Grupo Parlem)</span></p>
+            <p data-l="es">Diagnostico incidencias de fibra en tiempo real. Reviso el router, la ONT y la línea para distinguir un fallo individual de una avería de zona. Registro cada caso en el CRM y lo escalo a N2 o N3 cuando hace falta.</p>
+            <p data-l="en">I troubleshoot fibre connections in real time. I check the router, ONT and line to tell a local fault from an area-wide outage. I log each case in the CRM and escalate to Tier 2 or 3 when needed.</p>
+          </li>
+          <li>
+            <div class="job">
+              <h3 data-l="es">Investigador de seguridad <span>· Freelance</span></h3>
+              <h3 data-l="en">Security researcher <span>· Freelance</span></h3>
+              <p class="period">2025 – 2026</p>
+            </div>
+            <p class="org">Synack Red Team</p>
+            <p data-l="es">Hice pruebas de seguridad en aplicaciones web de clientes a través de una plataforma privada de acceso por entrevista. Automaticé el reconocimiento con scripts propios.</p>
+            <p data-l="en">I tested clients’ web applications on a private platform that selects researchers by interview. I wrote my own scripts to automate reconnaissance.</p>
+          </li>
+          <li>
+            <div class="job">
+              <h3 data-l="es">Técnico de seguridad junior <span>· Prácticas</span></h3>
+              <h3 data-l="en">Junior security technician <span>· Internship</span></h3>
+              <p class="period">2023 – 2024</p>
+            </div>
+            <p class="org">Wise Security Global</p>
+            <p data-l="es">Participé en auditorías de Windows, Active Directory y Linux. Probé aplicaciones web, redacté los informes y atendí consultas de soporte interno.</p>
+            <p data-l="en">I worked on Windows, Active Directory and Linux audits, tested web applications, wrote reports and helped colleagues on the internal help desk.</p>
+          </li>
+          <li>
+            <div class="job">
+              <h3 data-l="es">Técnico informático <span>· Prácticas</span></h3>
+              <h3 data-l="en">IT technician <span>· Internship</span></h3>
+              <p class="period">2021 – 2022</p>
+            </div>
+            <p class="org">Hospital Sant Rafael</p>
+            <p data-l="es">Gestioné usuarios en Active Directory y atendí incidencias de equipos Windows y redes LAN y VLAN a través del sistema de tickets.</p>
+            <p data-l="en">I managed user accounts in Active Directory and handled tickets for Windows workstations and LAN and VLAN issues.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="background">
+        <section id="habilidades">
+          <h2><span data-l="es">Habilidades</span><span data-l="en">Skills</span></h2>
+          <div class="prose" data-l="es">
+            <p>En <strong>sistemas y soporte</strong> trabajo con Ubuntu Server, systemd, Windows, Active Directory, Microsoft 365 y virtualización. Gestiono tickets y escalados a N2 y N3.</p>
+            <p>En <strong>redes</strong> trabajo con TCP/IP, DNS, DHCP, LAN y VLAN. En casa uso Tailscale para la VPN, Caddy como proxy inverso y ufw como cortafuegos.</p>
+            <p>Despliego servicios con <strong>Docker Compose</strong> y automatizo tareas con Bash, Python y API REST. Uso Git, restic para las copias y SMART para vigilar los discos.</p>
+            <p>En <strong>seguridad</strong> manejo Burp Suite, Metasploit y CrowdSec. Tengo nociones de SIEM con Microsoft Sentinel y KQL.</p>
+            <p>Hablo castellano y catalán de forma nativa e inglés a nivel C1.</p>
+          </div>
+          <div class="prose" data-l="en">
+            <p>My <strong>systems and support</strong> experience covers Ubuntu Server, systemd, Windows, Active Directory, Microsoft 365 and virtualisation. I handle tickets and escalate to Tier 2 and 3.</p>
+            <p>I work with <strong>TCP/IP, DNS, DHCP, LANs and VLANs</strong>. At home I use Tailscale for VPN access, Caddy as a reverse proxy and ufw as a firewall.</p>
+            <p>I deploy services with <strong>Docker Compose</strong> and automate tasks with Bash, Python and REST APIs. I use Git, restic for backups and SMART to monitor drive health.</p>
+            <p>My <strong>security</strong> toolkit includes Burp Suite, Metasploit and CrowdSec. I know the basics of SIEM with Microsoft Sentinel and KQL.</p>
+            <p>I’m a native speaker of Spanish and Catalan and speak English at C1 level.</p>
+          </div>
+        </section>
+        <section id="formacion">
+          <h2><span data-l="es">Formación</span><span data-l="en">Education &amp; certifications</span></h2>
+          <ul class="education">
+            <li>
+              <h3 data-l="es">FP de grado superior en Administración de Sistemas Informáticos en Red (ASIR)</h3>
+              <h3 data-l="en">Higher vocational diploma in Network Systems Administration (ASIR)</h3>
+              <p class="period">Ciclos Palcam · 2022 – 2024</p>
+              <p>Cisco CCNAv7, CyberOps Associate, Network Security.</p>
+            </li>
+            <li>
+              <h3 data-l="es">FP de grado medio en Sistemas Microinformáticos y Redes (SMR)</h3>
+              <h3 data-l="en">Vocational diploma in Microcomputer Systems and Networks (SMR)</h3>
+              <p class="period">Ciclos Palcam · 2021 – 2022</p>
+              <p>Cisco IT Essentials.</p>
+            </li>
+            <li>
+              <h3>CPTS <span>· Hack The Box</span></h3>
+              <p class="period">2024 – 2025</p>
+              <p data-l="es">Certificación práctica de pentesting. <a href="/cptsnotes.ctb.pdf">Apuntes</a> y <a href="/writeups.ctb.pdf">writeups</a> en PDF.</p>
+              <p data-l="en">Practical penetration testing certification. My <a href="/cptsnotes.ctb.pdf">notes</a> and <a href="/writeups.ctb.pdf">writeups</a> (PDF).</p>
+            </li>
+            <li><h3>Cambridge C1 Advanced</h3><p class="period">2024</p></li>
+          </ul>
+        </section>
       </div>
     </section>
 
-    <section id="homelab">
+    <section class="lab block" id="homelab">
       <div class="wrap">
-        <h2 data-l="es">El homelab</h2>
-        <h2 data-l="en">The homelab</h2>
-        <div class="prose lead">
-          <p data-l="es">Empezó en Windows y lo pasé a Ubuntu Server. Todo corre en Docker Compose, así que el servidor se puede reconstruir a partir de unos pocos archivos de texto. Tiene tres discos: un SSD para el sistema, un NVMe para fotos y archivos y uno de 10 TB para la biblioteca. Las copias se hacen cada día, cifradas con restic, a un disco USB y a Google Drive.</p>
-          <p data-l="en">It started on Windows and I moved it to Ubuntu Server. Everything runs on Docker Compose, so the server can be rebuilt from a handful of text files. It has three disks: an SSD for the system, an NVMe for photos and files and a 10 TB drive for the media library. Backups run every day, encrypted with restic, to a USB disk and to Google Drive.</p>
-          <p data-l="es">Lo más delicado es la red. El servidor reparte el DNS y el DHCP de toda la casa con AdGuard Home, así que si se cae, nadie tiene internet. Por eso cada cambio va con una copia previa y los pasos para deshacerlo, y está escrito qué hacer si no arranca: volver a encender el DHCP del router.</p>
-          <p data-l="en">The most sensitive part is the network. The server hands out DNS and DHCP for the whole house with AdGuard Home, so if it goes down, nobody has internet. That is why every change comes with a prior backup and rollback steps, and there is a written plan for when it does not boot: switch the router’s DHCP back on.</p>
+        <div class="section-head">
+          <div>
+            <h2>Homelab</h2>
+            <a class="repo" href="https://github.com/m0uwastaken/homelab"><svg class="icon" aria-hidden="true"><use href="#i-gh"/></svg><span data-l="es">Repositorio en GitHub</span><span data-l="en">GitHub repository</span></a>
+          </div>
+          <div class="lead">
+            <p data-l="es">Pasé el OptiPlex de Windows a Ubuntu Server. Con Docker Compose puedo reconstruir los servicios a partir de unos pocos archivos de texto. Lo más delicado es la red. Si el servidor no arranca, toda la casa se queda sin internet.</p>
+            <p data-l="en">I moved the OptiPlex from Windows to Ubuntu Server. With Docker Compose I can rebuild the services from a handful of text files. The network is the critical part. If the server won’t boot, the whole household loses internet access.</p>
+          </div>
         </div>
 
-        <figure>
-          <div class="diagram">
-            <p class="swipe" data-l="es">Desliza para ver el esquema completo →</p><p class="swipe" data-l="en">Swipe to see the full diagram →</p>
-            <div class="diagram-scroll">
-<svg viewBox="0 0 980 470" role="img" aria-labelledby="dg-t">
-            <title id="dg-t">Arquitectura del homelab</title>
-            <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="d-arrow"/></marker></defs>
-
-            <!-- Izquierda: quién entra -->
-            <rect class="d-box" x="20" y="48" width="180" height="56" rx="10"/>
-            <text class="d-t" x="110" y="72" text-anchor="middle">Internet</text>
-            <text class="d-s" x="110" y="90" text-anchor="middle">HTTPS</text>
-            <rect class="d-box" x="20" y="236" width="180" height="64" rx="10"/>
-            <text class="d-t" x="110" y="262" text-anchor="middle" data-l="es">Móvil y portátil</text>
-            <text class="d-t" x="110" y="262" text-anchor="middle" data-l="en">Phone and laptop</text>
-            <text class="d-s" x="110" y="281" text-anchor="middle" data-l="es">desde fuera, por VPN</text>
-            <text class="d-s" x="110" y="281" text-anchor="middle" data-l="en">remote, over VPN</text>
-            <rect class="d-box" x="20" y="376" width="180" height="64" rx="10"/>
-            <text class="d-t" x="110" y="402" text-anchor="middle" data-l="es">Aparatos de casa</text>
-            <text class="d-t" x="110" y="402" text-anchor="middle" data-l="en">Home devices</text>
-            <text class="d-s" x="110" y="421" text-anchor="middle" data-l="es">piden IP y DNS</text>
-            <text class="d-s" x="110" y="421" text-anchor="middle" data-l="en">get IP and DNS</text>
-
-            <path class="d-line" d="M200 76H266" marker-end="url(#ar)"/>
-            <path class="d-line d-dash" d="M200 268H266" marker-end="url(#ar)"/>
-            <path class="d-line" d="M200 408H266" marker-end="url(#ar)"/>
-
-            <!-- Centro: el servidor -->
-            <rect class="d-srv" x="250" y="14" width="460" height="440" rx="14"/>
-            <text class="d-h" x="270" y="38" data-l="es">SERVIDOR · UBUNTU SERVER · DOCKER</text>
-            <text class="d-h" x="270" y="38" data-l="en">SERVER · UBUNTU SERVER · DOCKER</text>
-
-            <rect class="d-acc" x="270" y="52" width="420" height="48" rx="9"/>
-            <text class="d-t" x="480" y="72" text-anchor="middle">Caddy + CrowdSec</text>
-            <text class="d-s" x="480" y="89" text-anchor="middle" data-l="es">proxy inverso con HTTPS automático · bloqueo de ataques (IPS)</text>
-            <text class="d-s" x="480" y="89" text-anchor="middle" data-l="en">reverse proxy with automatic HTTPS · attack blocking (IPS)</text>
-
-            <g>
-              <rect class="d-box" x="270" y="114" width="132" height="50" rx="8"/>
-              <text class="d-t" x="336" y="135" text-anchor="middle" data-l="es">Multimedia</text><text class="d-t" x="336" y="135" text-anchor="middle" data-l="en">Media</text>
-              <text class="d-s" x="336" y="152" text-anchor="middle">Jellyfin</text>
-              <rect class="d-box" x="414" y="114" width="132" height="50" rx="8"/>
-              <text class="d-t" x="480" y="135" text-anchor="middle" data-l="es">Fotos</text><text class="d-t" x="480" y="135" text-anchor="middle" data-l="en">Photos</text>
-              <text class="d-s" x="480" y="152" text-anchor="middle">Immich</text>
-              <rect class="d-box" x="558" y="114" width="132" height="50" rx="8"/>
-              <text class="d-t" x="624" y="135" text-anchor="middle" data-l="es">Archivos</text><text class="d-t" x="624" y="135" text-anchor="middle" data-l="en">Files</text>
-              <text class="d-s" x="624" y="152" text-anchor="middle">Nextcloud</text>
-              <rect class="d-box" x="270" y="172" width="132" height="50" rx="8"/>
-              <text class="d-t" x="336" y="193" text-anchor="middle" data-l="es">Domótica</text><text class="d-t" x="336" y="193" text-anchor="middle" data-l="en">Home automation</text>
-              <text class="d-s" x="336" y="210" text-anchor="middle">Home Assistant</text>
-              <rect class="d-box" x="414" y="172" width="132" height="50" rx="8"/>
-              <text class="d-t" x="480" y="193" text-anchor="middle" data-l="es">Panel</text><text class="d-t" x="480" y="193" text-anchor="middle" data-l="en">Dashboard</text>
-              <text class="d-s" x="480" y="210" text-anchor="middle">Homarr</text>
-              <rect class="d-box" x="558" y="172" width="132" height="50" rx="8"/>
-              <text class="d-t" x="624" y="193" text-anchor="middle" data-l="es">Apps propias</text><text class="d-t" x="624" y="193" text-anchor="middle" data-l="en">My own apps</text>
-              <text class="d-s" x="624" y="210" text-anchor="middle">Python</text>
-            </g>
-
-            <rect class="d-acc" x="270" y="244" width="200" height="48" rx="9"/>
-            <text class="d-t" x="370" y="264" text-anchor="middle">Tailscale</text>
-            <text class="d-s" x="370" y="281" text-anchor="middle" data-l="es">VPN para administrar</text>
-            <text class="d-s" x="370" y="281" text-anchor="middle" data-l="en">VPN for admin access</text>
-            <rect class="d-box" x="482" y="244" width="208" height="48" rx="9"/>
-            <text class="d-t" x="586" y="264" text-anchor="middle" data-l="es">Beszel + vigía</text>
-            <text class="d-t" x="586" y="264" text-anchor="middle" data-l="en">Beszel + watchdog</text>
-            <text class="d-s" x="586" y="281" text-anchor="middle" data-l="es">métricas · Bash · systemd</text>
-            <text class="d-s" x="586" y="281" text-anchor="middle" data-l="en">metrics · Bash · systemd</text>
-
-            <rect class="d-box" x="270" y="314" width="200" height="48" rx="9"/>
-            <text class="d-t" x="370" y="334" text-anchor="middle">socket-proxy</text>
-            <text class="d-s" x="370" y="351" text-anchor="middle" data-l="es">Docker en solo lectura</text>
-            <text class="d-s" x="370" y="351" text-anchor="middle" data-l="en">read-only Docker API</text>
-            <rect class="d-box" x="482" y="314" width="208" height="48" rx="9"/>
-            <text class="d-t" x="586" y="334" text-anchor="middle" data-l="es">Copias con restic</text>
-            <text class="d-t" x="586" y="334" text-anchor="middle" data-l="en">restic backups</text>
-            <text class="d-s" x="586" y="351" text-anchor="middle" data-l="es">diarias · cifradas</text>
-            <text class="d-s" x="586" y="351" text-anchor="middle" data-l="en">daily · encrypted</text>
-
-            <rect class="d-acc" x="270" y="384" width="200" height="48" rx="9"/>
-            <text class="d-t" x="370" y="404" text-anchor="middle">AdGuard Home</text>
-            <text class="d-s" x="370" y="421" text-anchor="middle" data-l="es">DNS y DHCP de la casa</text>
-            <text class="d-s" x="370" y="421" text-anchor="middle" data-l="en">home DNS and DHCP</text>
-            <rect class="d-box" x="482" y="384" width="208" height="48" rx="9"/>
-            <text class="d-t" x="586" y="404" text-anchor="middle" data-l="es">Avisos (ntfy)</text>
-            <text class="d-t" x="586" y="404" text-anchor="middle" data-l="en">Alerts (ntfy)</text>
-            <text class="d-s" x="586" y="421" text-anchor="middle" data-l="es">caídas, discos, copias</text>
-            <text class="d-s" x="586" y="421" text-anchor="middle" data-l="en">outages, disks, backups</text>
-
-            <!-- Derecha: discos, copias, móvil -->
-            <text class="d-h" x="760" y="40" data-l="es">DISCOS</text><text class="d-h" x="760" y="40" data-l="en">DISKS</text>
-            <rect class="d-box" x="760" y="52" width="200" height="42" rx="8"/>
-            <text class="d-t" x="860" y="78" text-anchor="middle" data-l="es">SSD · sistema</text><text class="d-t" x="860" y="78" text-anchor="middle" data-l="en">SSD · system</text>
-            <rect class="d-box" x="760" y="102" width="200" height="42" rx="8"/>
-            <text class="d-t" x="860" y="128" text-anchor="middle" data-l="es">NVMe · datos rápidos</text><text class="d-t" x="860" y="128" text-anchor="middle" data-l="en">NVMe · fast data</text>
-            <rect class="d-box" x="760" y="152" width="200" height="42" rx="8"/>
-            <text class="d-t" x="860" y="178" text-anchor="middle" data-l="es">HDD 10 TB · biblioteca</text><text class="d-t" x="860" y="178" text-anchor="middle" data-l="en">10 TB HDD · library</text>
-            <path class="d-line" d="M710 123H756" marker-end="url(#ar)"/>
-
-            <text class="d-h" x="760" y="250" data-l="es">COPIAS</text><text class="d-h" x="760" y="250" data-l="en">BACKUPS</text>
-            <rect class="d-box" x="760" y="262" width="200" height="42" rx="8"/>
-            <text class="d-t" x="860" y="288" text-anchor="middle" data-l="es">Disco USB externo</text><text class="d-t" x="860" y="288" text-anchor="middle" data-l="en">External USB disk</text>
-            <rect class="d-box" x="760" y="312" width="200" height="42" rx="8"/>
-            <text class="d-t" x="860" y="338" text-anchor="middle">Google Drive</text>
-            <path class="d-line" d="M690 338H726V283H756" marker-end="url(#ar)"/>
-            <path class="d-line" d="M726 333H756" marker-end="url(#ar)"/>
-
-            <text class="d-h" x="760" y="384" data-l="es">AVISOS</text><text class="d-h" x="760" y="384" data-l="en">ALERTS</text>
-            <rect class="d-box" x="760" y="394" width="200" height="42" rx="8"/>
-            <text class="d-t" x="860" y="420" text-anchor="middle" data-l="es">Mi móvil</text><text class="d-t" x="860" y="420" text-anchor="middle" data-l="en">My phone</text>
-            <path class="d-line" d="M690 408H756" marker-end="url(#ar)"/>
-          </svg>
+        <!-- Cada conexión mantiene juntos el origen y el destino al pasar a una columna. -->
+        <figure class="network" aria-label="Esquema de red, discos y copias" data-aria-en="Network, storage and backup diagram">
+          <div class="drawing">
+            <div class="map">
+              <div class="host">
+                <strong>Dell OptiPlex</strong>
+                <span>Ubuntu Server · Docker Compose</span>
+              </div>
+              <div class="flow in web">
+                <div class="node outer">Internet<small>HTTPS</small></div>
+                <span class="wire" aria-hidden="true"></span>
+                <div class="node inner">Caddy + CrowdSec<small data-l="es">Proxy inverso y protección</small><small data-l="en">Reverse proxy and protection</small></div>
+              </div>
+              <div class="flow in vpn">
+                <div class="node outer"><span data-l="es">Móvil y portátil</span><span data-l="en">Phone and laptop</span><small data-l="es">Desde fuera de casa</small><small data-l="en">Remote access</small></div>
+                <span class="wire" aria-hidden="true"></span>
+                <div class="node inner">Tailscale<small data-l="es">Administración por VPN</small><small data-l="en">Admin access over VPN</small></div>
+              </div>
+              <div class="flow in lan">
+                <div class="node outer"><span data-l="es">Equipos de casa</span><span data-l="en">Home devices</span><small data-l="es">Red local</small><small data-l="en">Local network</small></div>
+                <span class="wire" aria-hidden="true"></span>
+                <div class="node inner">AdGuard Home<small>DNS + DHCP</small></div>
+              </div>
+              <div class="flow out disk">
+                <div class="node inner"><span data-l="es">Discos internos</span><span data-l="en">Internal drives</span><small data-l="es">Control con SMART</small><small data-l="en">SMART monitoring</small></div>
+                <span class="wire" aria-hidden="true"></span>
+                <div class="node outer">SSD + NVMe<small data-l="es">HDD de 10 TB</small><small data-l="en">10 TB HDD</small></div>
+              </div>
+              <div class="flow out backup">
+                <div class="node inner">restic<small data-l="es">Copias diarias cifradas</small><small data-l="en">Daily encrypted backups</small></div>
+                <span class="wire" aria-hidden="true"></span>
+                <div class="node outer"><span data-l="es">Disco USB</span><span data-l="en">USB drive</span><small>Google Drive</small></div>
+              </div>
+              <div class="flow out notify">
+                <div class="node inner"><span data-l="es">Beszel + vigía</span><span data-l="en">Beszel + watchdog</span><small>Bash · systemd</small></div>
+                <span class="wire" aria-hidden="true"></span>
+                <div class="node outer">ntfy<small data-l="es">Avisos al móvil</small><small data-l="en">Phone alerts</small></div>
+              </div>
+              <div class="services">
+                <p>Jellyfin · Immich · Nextcloud · Home Assistant · Homarr</p>
+                <p data-l="es">Servicios propios en Python · socket-proxy de solo lectura</p>
+                <p data-l="en">My Python services · Read-only socket-proxy</p>
+              </div>
             </div>
           </div>
-          <figcaption data-l="es">Esquema simplificado. La línea discontinua es el acceso por VPN, el único camino para administrar.</figcaption>
-          <figcaption data-l="en">Simplified diagram. The dashed line is VPN access, the only way in for administration.</figcaption>
+          <figcaption data-l="es">La línea discontinua indica el acceso por VPN. Es la única vía de administración remota.</figcaption>
+          <figcaption data-l="en">The dashed line shows the VPN connection, the only way to administer the server remotely.</figcaption>
         </figure>
 
-        <dl class="parts">
-          <dt data-l="es">Red y acceso</dt><dt data-l="en">Networking and access</dt>
-          <dd data-l="es">AdGuard Home como DNS y DHCP de la casa, con bloqueo de publicidad. IP estática con netplan, firewall con ufw y acceso remoto solo por VPN (Tailscale).</dd>
-          <dd data-l="en">AdGuard Home as the home DNS and DHCP server, with ad blocking. Static IP with netplan, ufw firewall and remote access only over VPN (Tailscale).</dd>
-          <dt data-l="es">Seguridad</dt><dt data-l="en">Security</dt>
-          <dd data-l="es">Caddy con HTTPS automático y CrowdSec delante. SSH solo con clave, secretos fuera del repositorio con permisos 600, y los servicios que solo consultan Docker lo hacen a través de un proxy de solo lectura.</dd>
-          <dd data-l="en">Caddy with automatic HTTPS and CrowdSec in front. Key-only SSH, secrets kept out of the repository with 600 permissions, and services that only query Docker go through a read-only proxy.</dd>
-          <dt data-l="es">Almacenamiento y copias</dt><dt data-l="en">Storage and backups</dt>
-          <dd data-l="es">Copias diarias cifradas con restic a dos destinos y salud de los discos vigilada con SMART.</dd>
-          <dd data-l="en">Daily encrypted restic backups to two destinations and disk health monitored with SMART.</dd>
-          <dt data-l="es">Monitorización</dt><dt data-l="en">Monitoring</dt>
-          <dd data-l="es">Un vigía propio en Bash, con un timer de systemd cada 5 minutos: contenedores, servicios web, espacio, montajes y copias. Avisa al móvil (ntfy) cuando algo falla y cuando se resuelve, y manda un resumen a las 8:30. Beszel para las métricas.</dd>
-          <dd data-l="en">My own Bash watchdog on a systemd timer every 5 minutes: containers, web services, disk space, mounts and backups. It notifies my phone (ntfy) when something fails and when it recovers, and sends a summary at 8:30. Beszel for metrics.</dd>
-          <dt data-l="es">Agentes de IA</dt><dt data-l="en">AI agents</dt>
-          <dd data-l="es">Si un problema dura más de 10 minutos, un modelo lee el contexto y me manda un diagnóstico. Hay agentes que revisan la seguridad y el espacio en disco. Solo leen y tienen topes de uso diarios; los cambios los hago yo.</dd>
-          <dd data-l="en">If a problem lasts more than 10 minutes, a model reads the context and sends me a diagnosis. Other agents review security and disk usage. They only read and have daily usage caps; I make the changes.</dd>
-          <dt data-l="es">Operación</dt><dt data-l="en">Operations</dt>
-          <dd data-l="es">Un cambio cada vez, con copia previa y pasos para deshacerlo. Historial de incidencias con fecha, causa y solución, y documentación por servicio.</dd>
-          <dd data-l="en">One change at a time, with a prior backup and rollback steps. An incident log with date, cause and fix, and documentation for each service.</dd>
-        </dl>
+        <div class="operations">
+          <div class="prose">
+            <h3 data-l="es">Qué hago antes de tocar la red</h3>
+            <h3 data-l="en">Before I change the network</h3>
+            <p data-l="es">Hago una copia, anoto cómo volver atrás y aplico un cambio cada vez. Dejé por escrito cómo recuperar la conexión de casa si el servidor no arranca. El primer paso es <a href="#dhcp">reactivar el DHCP del router</a>.</p>
+            <p data-l="en">I take a backup, write down how to roll back and make one change at a time. I documented how to get the network back if the server won’t boot, starting with <a href="#dhcp">turning DHCP back on at the router</a>.</p>
+            <p data-l="es">Configuré una dirección fija con netplan y el cortafuegos con ufw. AdGuard Home filtra la publicidad. Caddy gestiona HTTPS de forma automática y CrowdSec bloquea ataques.</p>
+            <p data-l="en">I set a static address with netplan and configured the firewall with ufw. AdGuard Home filters ads. Caddy handles HTTPS automatically and CrowdSec blocks attacks.</p>
+            <p data-l="es">SSH solo acepta claves. Guardo los secretos fuera del repositorio con permisos <code>600</code>. Los servicios que solo consultan Docker acceden a través de un proxy de solo lectura.</p>
+            <p data-l="en">SSH only accepts keys. I keep secrets outside the repository with <code>600</code> permissions. Services that only query Docker use a read-only proxy.</p>
+          </div>
+          <div class="prose">
+            <h3 data-l="es">Dónde guardo los datos</h3>
+            <h3 data-l="en">Where the data lives</h3>
+            <p data-l="es">El sistema está en un SSD. Uso un NVMe para fotos y archivos y un disco de 10 TB para la biblioteca multimedia. Cada día, restic cifra las copias y las guarda en un disco USB y en Google Drive.</p>
+            <p data-l="en">The system runs on an SSD. I use an NVMe drive for photos and files, and a 10 TB disk for my media library. Every day, restic encrypts backups and stores them on a USB drive and in Google Drive.</p>
+            <p data-l="es">Vigilo la salud de los discos con SMART. Una de esas pruebas fue la que me llevó a <a href="#smart">retirar un disco de copias</a>.</p>
+            <p data-l="en">I monitor drive health with SMART. One of those tests prompted me to <a href="#smart">replace a backup disk</a>.</p>
+            <h3 data-l="es">Qué corre en Docker</h3>
+            <h3 data-l="en">What runs in Docker</h3>
+            <p data-l="es">Uso Jellyfin para la biblioteca multimedia, Immich para las fotos, Nextcloud para los archivos y Home Assistant para la domótica. Homarr es el panel de acceso.</p>
+            <p data-l="en">I use Jellyfin for media, Immich for photos, Nextcloud for files and Home Assistant for home automation. Homarr is my dashboard.</p>
+          </div>
+        </div>
 
-        <h3 data-l="es">Así se ve la vigilancia</h3>
-        <h3 data-l="en">What monitoring looks like</h3>
-        <figure>
-          <div class="shot"><img src="/img/agentes.webp" width="1600" height="652" loading="lazy" alt="Panel de los agentes: monitoreo, espacio, seguridad y desarrollo, con su programación y el último informe" /></div>
-          <figcaption data-l="es">El panel de los agentes. Último informe del de seguridad: «Sin riesgos explotables: SSH solo por clave, sin fallos, secretos en 600 y sin reinicio pendiente».</figcaption>
-          <figcaption data-l="en">The agents’ dashboard. The security agent’s last report: “No exploitable risks: key-only SSH, no failures, secrets at 600 and no pending reboot”.</figcaption>
-        </figure>
-        <figure>
-<pre class="term wrapline" aria-label="Extracto de vigia.log">2026-12-07 20:05:39 <span class="ok">RESUELTO</span> montaje:/srv/copias (duró 8 min)
-2026-12-07 21:12:47 <span class="ok">RESUELTO</span> unhealthy:warp (duró 10 min)
-2026-12-08 01:20:47 <span class="warn">NUEVO</span> montaje:/srv/copias: El punto de montaje /srv/copias no está montado.
-2026-12-08 01:25:57 <span class="ok">RESUELTO</span> montaje:/srv/copias (duró 5 min)</pre>
-          <figcaption data-l="es">Extracto de <code>vigia.log</code>. El disco de copias va por USB y a veces se desconecta: el vigía lo detecta y otro timer lo vuelve a montar.</figcaption>
-          <figcaption data-l="en">Excerpt from <code>vigia.log</code>. The backup disk is on USB and sometimes drops out: the watchdog notices and another timer remounts it.</figcaption>
-        </figure>
-        <figure>
-          <div class="shot" style="max-width:680px"><img src="/img/crowdsec.webp" width="1140" height="570" loading="lazy" alt="Panel de CrowdSec con las últimas alertas: escaneos de rutas y búsqueda de paneles de administración" /></div>
-          <figcaption data-l="es">CrowdSec en la última semana: 15 intentos desde 3 países, sobre todo bots que buscan paneles de administración y archivos sensibles. Las IPs están recortadas a propósito.</figcaption>
-          <figcaption data-l="en">CrowdSec over the last week: 15 attempts from 3 countries, mostly bots looking for admin panels and sensitive files. IPs are trimmed on purpose.</figcaption>
-        </figure>
-        <p class="prose" style="margin-top:28px"><a href="https://github.com/m0uwastaken/homelab" rel="noopener"><span data-l="es">Repositorio del homelab en GitHub</span><span data-l="en">Homelab repository on GitHub</span></a></p>
+        <div class="monitoring">
+          <div class="section-head">
+            <h3 data-l="es">Cómo detecto los fallos</h3>
+            <h3 data-l="en">How I spot failures</h3>
+            <div class="prose">
+              <p data-l="es">Escribí un vigía en Bash que un temporizador de systemd ejecuta <strong>cada cinco minutos</strong>. Comprueba los contenedores, los servicios web, el espacio libre, los montajes y las copias. Uso Beszel para las métricas.</p>
+              <p data-l="en">I wrote a Bash watchdog that runs on a systemd timer <strong>every five minutes</strong>. It checks containers, web services, free space, mounts and backups. I use Beszel for metrics.</p>
+              <p data-l="es">Con ntfy recibo un aviso cuando algo falla y otro cuando se resuelve. A las 8:30 me llega un resumen. Si el fallo dura más de diez minutos, un modelo revisa el contexto y me envía un diagnóstico.</p>
+              <p data-l="en">I get an alert via ntfy when something breaks and another when it recovers. I receive a summary at 08:30. If a fault lasts more than ten minutes, a model reviews the context and sends me a diagnosis.</p>
+            </div>
+          </div>
+          <figure class="evidence">
+            <a class="shot" href="/img/agentes.webp" aria-haspopup="dialog">
+              <img src="/img/agentes.webp" width="1600" height="652" loading="lazy" decoding="async" alt="Panel de monitorización, espacio, seguridad y desarrollo con la programación y los últimos informes." data-alt-en="Dashboard showing the monitoring, storage, security and development schedules and latest reports.">
+              <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar</span><span data-l="en">Enlarge</span></span>
+            </a>
+            <figcaption data-l="es">Los agentes que revisan el espacio y la seguridad tienen acceso de solo lectura y límites diarios de uso. El informe de seguridad de la captura confirma el acceso SSH por clave y los permisos de los secretos. Los cambios los hago yo.</figcaption>
+            <figcaption data-l="en">The storage and security agents have read-only access and daily usage limits. The security report shown here confirms key-only SSH and the permissions on secrets. I make the changes myself.</figcaption>
+          </figure>
+
+          <figure class="log">
+            <pre role="region" aria-label="Extracto de vigia.log con rutas ocultas" data-aria-en="Excerpt from vigia.log with paths redacted"><code lang="es"><span class="event"><time datetime="2026-12-07T20:05:39">2026-12-07 20:05:39</time> <strong class="ok">RESUELTO</strong> <span>montaje:<i>[…]</i> (duró 8 min)</span></span>
+<span class="event"><time datetime="2026-12-07T21:12:47">2026-12-07 21:12:47</time> <strong class="ok">RESUELTO</strong> <span>unhealthy:warp (duró 10 min)</span></span>
+<span class="event"><time datetime="2026-12-08T01:20:47">2026-12-08 01:20:47</time> <strong class="warn">NUEVO</strong> <span>montaje:<i>[…]</i>: El punto de montaje <i>[…]</i> no está montado.</span></span>
+<span class="event"><time datetime="2026-12-08T01:25:57">2026-12-08 01:25:57</time> <strong class="ok">RESUELTO</strong> <span>montaje:<i>[…]</i> (duró 5 min)</span></span></code></pre>
+            <figcaption data-l="es">En <code>vigia.log</code>, el 8 de diciembre a la 01:20, el vigía detectó que el disco USB de copias se había desconectado. Otro temporizador lo volvió a montar. A la 01:25 el vigía registró la recuperación. He ocultado las rutas.</figcaption>
+            <figcaption data-l="en">On 8 December at 01:20, the watchdog logged a disconnected USB backup drive in <code>vigia.log</code>. A separate timer remounted it. At 01:25 the watchdog logged the recovery. Paths are redacted.</figcaption>
+          </figure>
+
+          <figure class="evidence security">
+            <a class="shot" href="/img/crowdsec.webp" aria-haspopup="dialog">
+              <img src="/img/crowdsec.webp" width="1140" height="570" loading="lazy" decoding="async" alt="Alertas de CrowdSec por escaneos y búsquedas de paneles de administración. Direcciones recortadas." data-alt-en="CrowdSec alerts for scans and searches for admin panels. Addresses are truncated.">
+              <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar</span><span data-l="en">Enlarge</span></span>
+            </a>
+            <figcaption>
+              <strong data-l="es">Qué detecta CrowdSec</strong><strong data-l="en">What CrowdSec detects</strong>
+              <span data-l="es">En los siete días de la captura, CrowdSec registró 15 intentos desde tres países. La mayoría eran bots que buscaban paneles de administración y archivos sensibles. He recortado las direcciones IP.</span>
+              <span data-l="en">Over the seven days shown, CrowdSec recorded 15 attempts from three countries. Most were bots looking for admin panels and sensitive files. I’ve truncated the IP addresses.</span>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section id="incidencias">
-      <div class="wrap">
-        <h2 data-l="es">Incidencias que he resuelto</h2>
-        <h2 data-l="en">Incidents I have solved</h2>
-        <p class="prose lead" data-l="es">Apunto cada incidencia con su fecha, la causa y lo que cambié. Estas son cuatro de las que más aprendí.</p>
-        <p class="prose lead" data-l="en">I log every incident with its date, cause and what I changed. These are four I learnt the most from.</p>
-
-        <article class="inc">
-          <time datetime="2026-11-27">27 nov 2026</time>
-          <div class="prose">
-            <h3 data-l="es">Docker arrancó antes que los discos</h3>
-            <h3 data-l="en">Docker started before the disks</h3>
-            <p data-l="es">Después de un reinicio, once contenedores veían vacía la carpeta de datos. El disco estaba pasando una comprobación (fsck) que tardó un minuto, y Docker no lo esperó. Ese día lo resolví reiniciando los contenedores afectados. El arreglo de fondo vino después: un drop-in de systemd para que Docker espere a los montajes (<code>Wants=</code> y <code>After=</code>) y una alerta nueva en el vigía para cuando un contenedor ve un montaje vacío.</p>
-            <p data-l="en">After a reboot, eleven containers saw an empty data folder. The disk was running a filesystem check (fsck) that took a minute, and Docker did not wait for it. That day I fixed it by restarting the affected containers. The root fix came later: a systemd drop-in so Docker waits for the mounts (<code>Wants=</code> and <code>After=</code>) and a new watchdog alert for when a container sees an empty mount.</p>
-          </div>
-        </article>
-        <article class="inc">
-          <time datetime="2026-11-23">23 nov 2026</time>
-          <div class="prose">
-            <h3 data-l="es">907 GB a un disco nuevo, sin perder nada</h3>
-            <h3 data-l="en">907 GB to a new disk, losing nothing</h3>
-            <p data-l="es">Cambié el disco de datos por uno de 10 TB con un script por fases: preparar, copiar en caliente, un corte de pocos minutos y verificar. No di la copia por buena hasta comprobar que en origen y destino coincidían los 25.485 archivos y los 564 enlaces duros. El disco viejo se quedó desconectado e intacto, por si acaso.</p>
-            <p data-l="en">I replaced the data disk with a 10 TB one using a phased script: prepare, copy while live, a cut-over of a few minutes, verify. I did not accept the copy until source and destination matched on all 25,485 files and 564 hard links. The old disk stayed disconnected and untouched, just in case.</p>
-          </div>
-        </article>
-        <article class="inc">
-          <time datetime="2026-11-19">19 nov 2026</time>
-          <div class="prose">
-            <h3 data-l="es">El DHCP de casa, dentro de un contenedor</h3>
-            <h3 data-l="en">Home DHCP inside a container</h3>
-            <p data-l="es">El router de la operadora no deja cambiar los DNS, así que para bloquear publicidad en toda la casa tenía que repartir yo el DHCP. Puse IP estática al servidor, abrí el 67/udp en el firewall, pasé AdGuard Home a la red del host (en una red de Docker no ve los broadcast) y até el DNS a la IP del servidor para que no chocara con systemd-resolved. Lo comprobé desde el PC con <code>ipconfig /all</code> y <code>nslookup</code>. El plan B, si el servidor cae, es volver a encender el DHCP del router.</p>
-            <p data-l="en">The ISP router doesn’t allow changing DNS servers, so to block ads across the house I had to run DHCP myself. I gave the server a static IP, opened 67/udp in the firewall, moved AdGuard Home to host networking (on a Docker network it can’t see broadcasts) and bound DNS to the server IP so it wouldn’t clash with systemd-resolved. I verified it from the PC with <code>ipconfig /all</code> and <code>nslookup</code>. Plan B, if the server goes down, is to switch the router’s DHCP back on.</p>
-          </div>
-        </article>
-        <article class="inc">
-          <time datetime="2026-11-09">9 nov 2026</time>
-          <div class="prose">
-            <h3 data-l="es">Un disco de copias que empezaba a fallar</h3>
-            <h3 data-l="en">A backup disk starting to fail</h3>
-            <p data-l="es">El test SMART largo se paró al 50 % con un error de lectura y aparecieron 11 sectores pendientes. Leí ese sector a mano para confirmarlo, retiré el disco y puse otro. Las copias no corrieron peligro porque también van a la nube.</p>
-            <p data-l="en">The extended SMART test stopped at 50% with a read error and 11 pending sectors showed up. I read that sector by hand to confirm it, retired the disk and put in another one. Backups were never at risk because they also go to the cloud.</p>
-          </div>
-        </article>
+    <section class="wrap block" id="incidencias">
+      <div class="section-head">
+        <h2><span data-l="es">Incidencias resueltas</span><span data-l="en">Resolved incidents</span></h2>
+        <p class="lead" data-l="es">Por cada incidencia anoto la fecha, la causa y lo que hice para resolverla. Estos cuatro casos son del servidor de casa.</p>
+        <p class="lead" data-l="en">I keep a dated record of what went wrong on my server, why it happened and what I changed. Here are four entries from my homelab.</p>
       </div>
+      <article class="case" id="docker">
+        <div>
+          <time datetime="2026-11-27">27 <span data-l="es">nov</span><span data-l="en">Nov</span> 2026</time>
+          <h3 data-l="es">Docker arrancó antes que los discos</h3>
+          <h3 data-l="en">Docker started before the disks were mounted</h3>
+        </div>
+        <div class="prose" data-l="es">
+          <p>Después de un reinicio, <strong>once contenedores veían vacía la carpeta de datos</strong>. El disco tardó un minuto en completar la comprobación del sistema de archivos (<code>fsck</code>). Docker ya había arrancado.</p>
+          <p>Ese día recuperé el servicio reiniciando los contenedores afectados. Después añadí un <em>drop-in</em> de systemd con <code>Wants=</code> y <code>After=</code> para que Docker esperara a los montajes. También añadí una alerta al vigía por si un contenedor volvía a ver un montaje vacío.</p>
+        </div>
+        <div class="prose" data-l="en">
+          <p>After a reboot, <strong>eleven containers saw an empty data directory</strong>. The disk took a minute to complete its file system check (<code>fsck</code>). Docker had already started.</p>
+          <p>I restored service that day by restarting the affected containers. Later, I added a systemd drop-in with <code>Wants=</code> and <code>After=</code> so Docker would wait for the mounts. I also added a watchdog alert in case a container saw an empty mount again.</p>
+        </div>
+      </article>
+      <article class="case" id="migracion">
+        <div>
+          <time datetime="2026-11-23">23 <span data-l="es">nov</span><span data-l="en">Nov</span> 2026</time>
+          <h3 data-l="es">Cómo comprobé una migración de 907 GB</h3>
+          <h3 data-l="en">How I verified a 907 GB migration</h3>
+        </div>
+        <div class="prose" data-l="es">
+          <p>Cambié el disco de datos por uno de 10 TB. Dividí el script en fases para copiar en caliente y limitar el corte a unos minutos.</p>
+          <p>Antes de dar la migración por buena, comprobé que coincidían en origen y destino los <strong>25.485 archivos y los 564 enlaces duros</strong>. Dejé el disco anterior desconectado e intacto por si tenía que volver atrás.</p>
+        </div>
+        <div class="prose" data-l="en">
+          <p>I replaced the data disk with a 10 TB drive. I split the script into stages to copy the data while services were running and keep downtime to a few minutes.</p>
+          <p>Before signing off on the migration, I checked that all <strong>25,485 files and 564 hard links</strong> matched on both drives. I left the old disk disconnected and untouched in case I needed to roll back.</p>
+        </div>
+      </article>
+      <article class="case" id="dhcp">
+        <div>
+          <time datetime="2026-11-19">19 <span data-l="es">nov</span><span data-l="en">Nov</span> 2026</time>
+          <h3 data-l="es">El DHCP de casa pasó a un contenedor</h3>
+          <h3 data-l="en">Moving home DHCP into a container</h3>
+        </div>
+        <div class="prose" data-l="es">
+          <p>El router de la operadora no permitía cambiar los servidores DNS. Para filtrar la publicidad en toda la casa, pasé el DHCP a AdGuard Home.</p>
+          <p>Asigné una dirección fija al servidor y abrí el puerto <code>67/udp</code> en el cortafuegos. Pasé el contenedor a la red del host para que recibiera las peticiones de difusión y vinculé el DNS a la dirección del servidor para evitar un conflicto con <code>systemd-resolved</code>.</p>
+          <p><strong>Lo comprobé desde el PC</strong> con <code>ipconfig /all</code> y <code>nslookup</code>. Si falla el servidor, puedo volver a activar el DHCP del router.</p>
+        </div>
+        <div class="prose" data-l="en">
+          <p>My ISP’s router wouldn’t let me change DNS servers. To filter ads across the home network, I moved DHCP to AdGuard Home.</p>
+          <p>I assigned the server a static address and opened <code>67/udp</code> in the firewall. I switched the container to host networking so it could receive broadcast requests and bound DNS to the server’s address to avoid a conflict with <code>systemd-resolved</code>.</p>
+          <p><strong>I verified the setup from my PC</strong> with <code>ipconfig /all</code> and <code>nslookup</code>. If the server goes down, I can turn DHCP back on at the router.</p>
+        </div>
+      </article>
+      <article class="case" id="smart">
+        <div>
+          <time datetime="2026-11-09">9 <span data-l="es">nov</span><span data-l="en">Nov</span> 2026</time>
+          <h3 data-l="es">Un error de lectura en el disco de copias</h3>
+          <h3 data-l="en">A read error on the backup drive</h3>
+        </div>
+        <div class="prose" data-l="es">
+          <p>La prueba SMART larga se detuvo al 50 % con un error de lectura. Había <strong>11 sectores pendientes</strong>.</p>
+          <p>Intenté leer el sector afectado manualmente para confirmar el fallo. Retiré el disco y lo sustituí. Las copias también estaban en Google Drive.</p>
+        </div>
+        <div class="prose" data-l="en">
+          <p>The extended SMART test stopped halfway through with a read error. The disk reported <strong>11 pending sectors</strong>.</p>
+          <p>I tried reading the affected sector manually to confirm the fault, then retired and replaced the drive. The backups were also stored in Google Drive.</p>
+        </div>
+      </article>
     </section>
 
-    <section id="herramientas">
-      <div class="wrap">
-        <h2 data-l="es">Herramientas propias</h2>
-        <h2 data-l="en">My own tools</h2>
-        <p class="prose lead" data-l="es">Servicios en Python que corren en el servidor, cada uno en su contenedor y con su interfaz web. Están publicados en GitHub.</p>
-        <p class="prose lead" data-l="en">Python services that run on the server, each in its own container with a web interface. They are published on GitHub.</p>
-        <h3><a href="https://github.com/m0uwastaken/subrr" rel="noopener">subrr</a></h3>
-        <p class="prose" data-l="es">Traduce los subtítulos que traen los vídeos cuando no existen en castellano. Usa una cadena de motores: si uno falla o se queda sin cupo a mitad, sigue el siguiente desde donde iba, y lo que traduce un motor de reserva queda marcado para rehacerlo. Lee con OCR los subtítulos que vienen como imagen.</p>
-        <p class="prose" data-l="en">Translates the subtitles that come inside videos when there is no Spanish version. It uses a chain of engines: if one fails or runs out of quota halfway, the next one picks up where it left off, and anything translated by a fallback engine is flagged to be redone. It reads image-based subtitles with OCR.</p>
-        <figure style="max-width:760px">
-          <div class="shot"><img src="/img/subrr-motores.webp" width="1065" height="628" loading="lazy" alt="subrr: ajustes de los motores de traducción" /></div>
+    <section id="herramientas" class="wrap block edged">
+      <div class="section-head">
+        <h2><span data-l="es">Herramientas propias</span><span data-l="en">Tools I built</span></h2>
+        <p class="lead" data-l="es">Escribí dos servicios en Python para mi biblioteca multimedia. Cada uno tiene su propio contenedor y una interfaz web.</p>
+        <p class="lead" data-l="en">I wrote two Python services for my media library. Each runs in its own container and has a web interface.</p>
+      </div>
+      <div class="projects">
+        <div>
+          <article class="prose">
+            <h3><a href="https://github.com/m0uwastaken/subrr">subrr<svg class="icon" aria-hidden="true"><use href="#i-gh"/></svg></a></h3>
+            <p data-l="es">Traduce los subtítulos al castellano cuando el vídeo no los incluye en ese idioma. Si un motor falla o agota su cuota, el siguiente retoma la traducción donde se quedó. Las líneas traducidas por un motor de reserva quedan marcadas para rehacerlas. Si los subtítulos son imágenes, subrr los lee con OCR.</p>
+            <p data-l="en">It translates embedded subtitles into Spanish when the video has no Spanish track. If an engine fails or hits its quota, the next one picks up where it left off. Lines translated by a fallback engine are flagged for another pass. For image-based subtitles, subrr uses OCR.</p>
+          </article>
+          <article class="prose">
+            <h3><a href="https://github.com/m0uwastaken/duberr">duberr<svg class="icon" aria-hidden="true"><use href="#i-gh"/></svg></a></h3>
+            <p data-l="es">Sincroniza el audio en castellano con la mejor versión de vídeo disponible sin recodificar. Mide el desfase y corrige la velocidad y la deriva. Primero escribe un archivo temporal y comprueba el resultado. Después lo renombra y conserva el original en la papelera por si hay que deshacer el cambio.</p>
+            <p data-l="en">It synchronises Spanish audio with the best available video without re-encoding. It measures the offset, corrects speed and drift, then writes a temporary file and checks the result. It renames the new file and keeps the original in the recycle bin so I can undo the change.</p>
+          </article>
+        </div>
+        <figure class="evidence">
+          <a class="shot" href="/img/subrr-motores.webp" aria-haspopup="dialog">
+            <img src="/img/subrr-motores.webp" width="1065" height="628" loading="lazy" decoding="async" alt="Panel de subrr para configurar el orden y la reserva de los motores de traducción." data-alt-en="The subrr settings for ordering translation engines and choosing a fallback.">
+            <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar</span><span data-l="en">Enlarge</span></span>
+          </a>
+          <figcaption data-l="es">En subrr puedo elegir el orden de los motores y cuáles se usan solo como reserva.</figcaption>
+          <figcaption data-l="en">In subrr I can set the order of the engines and decide which ones to keep in reserve.</figcaption>
         </figure>
-        <h3><a href="https://github.com/m0uwastaken/duberr" rel="noopener">duberr</a></h3>
-        <p class="prose" data-l="es">Une una pista de audio en castellano con la mejor versión de imagen disponible, sin recodificar. Mide el desfase entre pistas, corrige velocidad y deriva, y comprueba el resultado antes de sustituir nada. Nunca modifica un archivo existente: escribe uno temporal, lo renombra y guarda el original en una papelera para poder deshacer.</p>
-        <p class="prose" data-l="en">Combines a Spanish audio track with the best available video, without re-encoding. It measures the offset between tracks, corrects speed and drift, and checks the result before replacing anything. It never modifies an existing file: it writes a temporary one, renames it and keeps the original in a recycle bin for undo.</p>
       </div>
     </section>
 
-
-    <section id="contacto">
-      <div class="wrap">
-        <h2 data-l="es">Contacto</h2>
-        <h2 data-l="en">Contact</h2>
-        <p class="prose lead" data-l="es">Si buscáis a alguien para soporte N2 o sistemas, escríbeme por correo o por LinkedIn.</p>
-        <p class="prose lead" data-l="en">If you are looking for someone for Tier 2 support or systems, write to me by email or on LinkedIn.</p>
-        <div class="actions">
-          <a class="btn primary" href="mailto:bbiagetti0@gmail.com"><svg><use href="#i-mail"/></svg>bbiagetti0@gmail.com</a>
-          <a class="btn" href="https://www.linkedin.com/in/felipe-cami-biagetti-6b9229255/" rel="noopener"><svg><use href="#i-in"/></svg>LinkedIn</a>
-          <a class="btn" href="/cv/CV_Felipe_Cami_ES.pdf" data-l="es" download><svg><use href="#i-down"/></svg>CV (PDF)</a>
-          <a class="btn" href="/cv/CV_Felipe_Cami_EN.pdf" data-l="en" download><svg><use href="#i-down"/></svg>CV (PDF)</a>
+    <section id="contacto" class="contact block">
+      <div class="wrap section-head">
+        <h2><span data-l="es">Contacto</span><span data-l="en">Contact</span></h2>
+        <div>
+          <p data-l="es">Si buscas a alguien para soporte N2 o administración de sistemas junior, escríbeme. Estoy en Barcelona y busco trabajo en remoto o híbrido.</p>
+          <p data-l="en">If you’re hiring for Tier 2 support or a junior sysadmin role, get in touch. I’m based in Barcelona and looking for remote or hybrid work.</p>
+          <a class="email" href="mailto:bbiagetti0@gmail.com">bbiagetti0@gmail.com</a>
+          <div class="actions">
+            <a href="https://www.linkedin.com/in/felipe-cami-biagetti-6b9229255/"><svg aria-hidden="true" class="icon"><use href="#i-in"/></svg>LinkedIn</a>
+            <a href="https://github.com/m0uwastaken"><svg class="icon" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a>
+            <a href="/cv/CV_Felipe_Cami_ES.pdf" data-l="es" download="CV_Felipe_Cami_ES.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>CV (PDF)</a>
+            <a href="/cv/CV_Felipe_Cami_EN.pdf" data-l="en" download="CV_Felipe_Cami_EN.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>CV (PDF)</a>
+          </div>
         </div>
       </div>
     </section>
@@ -415,11 +480,24 @@ Size  Used Avail Use%
 
   <footer>
     <div class="wrap">
-      <span>Felipe Cami Biagetti · Barcelona</span>
-      <span>2026</span>
+      <span>Felipe Cami Biagetti · 2026</span>
+      <a href="#inicio"><span data-l="es">Volver arriba</span><span data-l="en">Back to top</span></a>
     </div>
   </footer>
 
-  <dialog class="viewer" id="viewer"><button type="button"><span data-l="es">Cerrar</span><span data-l="en">Close</span></button><img alt="" /></dialog>
+  <dialog id="viewer" aria-label="Visor de capturas" data-aria-en="Screenshot viewer">
+    <div class="viewer-controls">
+      <button id="zoom" type="button" aria-pressed="false">
+        <svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg>
+        <span data-l="es">Tamaño real</span><span data-l="en">Actual size</span>
+      </button>
+      <form method="dialog">
+        <button type="submit" autofocus><span data-l="es">Cerrar</span><span data-l="en">Close</span><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </form>
+    </div>
+    <div class="viewport" tabindex="0" role="region" aria-label="Captura ampliada" data-aria-en="Enlarged screenshot">
+      <img alt="">
+    </div>
+  </dialog>
 </body>
 </html>
