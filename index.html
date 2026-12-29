@@ -237,8 +237,8 @@ Size  Used Avail Use%
             <a class="repo" href="https://github.com/m0uwastaken/homelab"><svg class="icon" aria-hidden="true"><use href="#i-gh"/></svg><span data-l="es">Repositorio en GitHub</span><span data-l="en">GitHub repository</span></a>
           </div>
           <div class="lead">
-            <p data-l="es">Pasé el OptiPlex de Windows a Ubuntu Server. Con Docker Compose puedo reconstruir los servicios a partir de unos pocos archivos de texto. Lo más delicado es la red. Si el servidor no arranca, toda la casa se queda sin internet.</p>
-            <p data-l="en">I moved the OptiPlex from Windows to Ubuntu Server. With Docker Compose I can rebuild the services from a handful of text files. The network is the critical part. If the server won’t boot, the whole household loses internet access.</p>
+            <p data-l="es">Antes tenía que dejar encendido mi PC con Windows para que funcionara el homelab. Trasladé los servicios a un Dell OptiPlex de segunda mano con Ubuntu Server. Con Docker Compose puedo reconstruirlos a partir de unos pocos archivos de texto.</p>
+            <p data-l="en">I used to have to leave my Windows PC on to keep the homelab running. I moved the services to a second-hand Dell OptiPlex running Ubuntu Server. With Docker Compose I can rebuild them from a handful of text files.</p>
           </div>
         </div>
 
@@ -292,6 +292,14 @@ Size  Used Avail Use%
         </figure>
 
         <div class="operations">
+          <figure class="inside">
+            <a class="shot" href="/img/optiplex-interior.jpg" aria-haspopup="dialog">
+              <img src="/img/optiplex-interior.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Mi Dell OptiPlex abierto, con el disco de datos arriba a la izquierda y el switch de red a la derecha." data-alt-en="My Dell OptiPlex with the cover off, the data drive at the top left and the network switch on the right.">
+              <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar</span><span data-l="en">Enlarge</span></span>
+            </a>
+            <figcaption data-l="es">Mi OptiPlex 7060 SFF por dentro. A la derecha, el switch que conecta el equipo a la red de casa.</figcaption>
+            <figcaption data-l="en">Inside my OptiPlex 7060 SFF. The switch on the right connects it to the home network.</figcaption>
+          </figure>
           <div class="prose">
             <h3 data-l="es">Qué hago antes de tocar la red</h3>
             <h3 data-l="en">Before I change the network</h3>
@@ -301,8 +309,6 @@ Size  Used Avail Use%
             <p data-l="en">I set a static address with netplan and configured the firewall with ufw. AdGuard Home filters ads. Caddy handles HTTPS automatically and CrowdSec blocks attacks.</p>
             <p data-l="es">SSH solo acepta claves. Guardo los secretos fuera del repositorio con permisos <code>600</code>. Los servicios que solo consultan Docker acceden a través de un proxy de solo lectura.</p>
             <p data-l="en">SSH only accepts keys. I keep secrets outside the repository with <code>600</code> permissions. Services that only query Docker use a read-only proxy.</p>
-          </div>
-          <div class="prose">
             <h3 data-l="es">Dónde guardo los datos</h3>
             <h3 data-l="en">Where the data lives</h3>
             <p data-l="es">El sistema está en un SSD. Uso un NVMe para fotos y archivos y un disco de 10 TB para la biblioteca multimedia. Cada día, restic cifra las copias y las guarda en un disco USB y en Google Drive.</p>
@@ -318,22 +324,52 @@ Size  Used Avail Use%
 
         <div class="monitoring">
           <div class="section-head">
-            <h3 data-l="es">Cómo detecto los fallos</h3>
-            <h3 data-l="en">How I spot failures</h3>
             <div class="prose">
-              <p data-l="es">Escribí un vigía en Bash que un temporizador de systemd ejecuta <strong>cada cinco minutos</strong>. Comprueba los contenedores, los servicios web, el espacio libre, los montajes y las copias. Uso Beszel para las métricas.</p>
-              <p data-l="en">I wrote a Bash watchdog that runs on a systemd timer <strong>every five minutes</strong>. It checks containers, web services, free space, mounts and backups. I use Beszel for metrics.</p>
-              <p data-l="es">Con ntfy recibo un aviso cuando algo falla y otro cuando se resuelve. A las 8:30 me llega un resumen. Si el fallo dura más de diez minutos, un modelo revisa el contexto y me envía un diagnóstico.</p>
-              <p data-l="en">I get an alert via ntfy when something breaks and another when it recovers. I receive a summary at 08:30. If a fault lasts more than ten minutes, a model reviews the context and sends me a diagnosis.</p>
+              <h3 data-l="es">Cómo detecto los fallos</h3>
+              <h3 data-l="en">How I spot failures</h3>
+              <p data-l="es">En Beszel comparo el uso de CPU y memoria del servidor con el de cada contenedor. Así puedo ver qué servicio coincide con un pico de consumo.</p>
+              <p data-l="en">In Beszel I compare the server’s CPU and memory usage with each container’s metrics. That helps me see which services are active during a spike.</p>
+              <p data-l="es">También escribí un vigía en Bash. Un temporizador de systemd lo ejecuta <strong>cada cinco minutos</strong> para comprobar los contenedores, los servicios web, el espacio libre, los montajes y las copias.</p>
+              <p data-l="en">I also wrote a Bash watchdog. A systemd timer runs it <strong>every five minutes</strong> to check containers, web services, free space, mounts and backups.</p>
             </div>
+            <figure>
+              <a class="shot" href="/img/beszel.webp" aria-haspopup="dialog">
+                <img src="/img/beszel.webp" width="1572" height="672" loading="lazy" decoding="async" alt="Beszel muestra la CPU y la memoria del servidor y de los contenedores durante una hora." data-alt-en="Beszel charts comparing server and Docker CPU and memory usage over one hour.">
+                <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar</span><span data-l="en">Enlarge</span></span>
+              </a>
+              <figcaption data-l="es">Poco después de las 03:00, el pico de CPU del servidor coincide con el de Docker. En la gráfica inferior derecha se ve cómo baja la memoria de los contenedores.</figcaption>
+              <figcaption data-l="en">Just after 03:00, CPU usage spikes on both the host and Docker charts. The lower right chart shows the drop in container memory usage.</figcaption>
+            </figure>
           </div>
+
+          <figure class="alert-trail">
+            <figcaption class="prose">
+              <h4 data-l="es">Del aviso a la recuperación</h4>
+              <h4 data-l="en">From alert to recovery</h4>
+              <p data-l="es">A las 00:29 recibí dos alertas de Beszel en el móvil a través de ntfy. En los diez minutos anteriores, el uso medio de CPU fue del 94,82&nbsp;% y la temperatura media, de 81,90&nbsp;°C.</p>
+              <p data-l="en">At 00:29, I got two Beszel alerts on my phone via ntfy. Over the previous ten minutes, CPU usage averaged 94.82% and the temperature averaged 81.90&nbsp;°C.</p>
+              <p data-l="es">En Homarr, las dos entradas de arriba confirman que el uso de CPU y la temperatura volvieron a estar por debajo de sus umbrales.</p>
+              <p data-l="en">The two most recent entries in Homarr show that CPU usage and temperature both fell back below their thresholds.</p>
+            </figcaption>
+            <div class="alert-pair">
+              <a class="shot" href="/img/ntfy-movil.webp" aria-haspopup="dialog">
+                <img src="/img/ntfy-movil.webp" width="600" height="468" loading="lazy" decoding="async" alt="ntfy en el móvil con los dos avisos de CPU y temperatura de las 00:29." data-alt-en="The two CPU and temperature alerts in ntfy on my phone at 00:29.">
+                <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar ntfy</span><span data-l="en">Enlarge ntfy</span></span>
+              </a>
+              <a class="shot" href="/img/homarr-alertas.webp" aria-haspopup="dialog">
+                <img src="/img/homarr-alertas.webp" width="396" height="534" loading="lazy" decoding="async" alt="Historial de Homarr con los avisos abajo y las dos recuperaciones arriba." data-alt-en="Homarr history showing the alerts at the bottom and both recoveries at the top.">
+                <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar Homarr</span><span data-l="en">Enlarge Homarr</span></span>
+              </a>
+            </div>
+          </figure>
+
           <figure class="evidence">
             <a class="shot" href="/img/agentes.webp" aria-haspopup="dialog">
               <img src="/img/agentes.webp" width="1600" height="652" loading="lazy" decoding="async" alt="Panel de monitorización, espacio, seguridad y desarrollo con la programación y los últimos informes." data-alt-en="Dashboard showing the monitoring, storage, security and development schedules and latest reports.">
               <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar</span><span data-l="en">Enlarge</span></span>
             </a>
-            <figcaption data-l="es">Los agentes que revisan el espacio y la seguridad tienen acceso de solo lectura y límites diarios de uso. El informe de seguridad de la captura confirma el acceso SSH por clave y los permisos de los secretos. Los cambios los hago yo.</figcaption>
-            <figcaption data-l="en">The storage and security agents have read-only access and daily usage limits. The security report shown here confirms key-only SSH and the permissions on secrets. I make the changes myself.</figcaption>
+            <figcaption data-l="es">El vigía avisa cuando detecta un fallo y cuando se resuelve. A las 8:30 envía un resumen. Si un fallo dura más de diez minutos, un modelo revisa el contexto y me envía un diagnóstico. Los agentes de espacio y seguridad tienen acceso de solo lectura y límites diarios de uso. Los cambios los hago yo.</figcaption>
+            <figcaption data-l="en">The watchdog reports failures and recoveries and sends a summary at 08:30. If a fault lasts more than ten minutes, a model reviews the context and sends me a diagnosis. The storage and security agents have read-only access and daily usage limits. I make the changes myself.</figcaption>
           </figure>
 
           <figure class="log">
@@ -401,6 +437,14 @@ Size  Used Avail Use%
           <time datetime="2026-11-19">19 <span data-l="es">nov</span><span data-l="en">Nov</span> 2026</time>
           <h3 data-l="es">El DHCP de casa pasó a un contenedor</h3>
           <h3 data-l="en">Moving home DHCP into a container</h3>
+          <figure class="dns-test">
+            <a class="shot" href="/img/adguard-dns.webp" aria-haspopup="dialog">
+              <img src="/img/adguard-dns.webp" width="599" height="304" loading="lazy" decoding="async" alt="Panel de AdGuard Home con 2.996 consultas DNS y 763 bloqueos por filtros." data-alt-en="AdGuard Home dashboard showing 2,996 DNS queries and 763 requests blocked by filters.">
+              <span class="expand"><svg class="icon" aria-hidden="true"><use href="#i-enlarge"/></svg><span data-l="es">Ampliar</span><span data-l="en">Enlarge</span></span>
+            </a>
+            <figcaption data-l="es">Prueba inicial de DNS con un solo PC, antes de cambiar el DHCP de casa.</figcaption>
+            <figcaption data-l="en">My initial DNS test on one PC, before changing DHCP for the whole house.</figcaption>
+          </figure>
         </div>
         <div class="prose" data-l="es">
           <p>El router de la operadora no permitía cambiar los servidores DNS. Para filtrar la publicidad en toda la casa, pasé el DHCP a AdGuard Home.</p>
@@ -458,6 +502,13 @@ Size  Used Avail Use%
           <figcaption data-l="en">In subrr I can set the order of the engines and decide which ones to keep in reserve.</figcaption>
         </figure>
       </div>
+      <article id="duobara" class="work-in-progress">
+        <h3>DuoBara <abbr data-l="es" title="Prototipo en desarrollo">WIP</abbr><abbr data-l="en" title="Work in progress">WIP</abbr>
+          <svg width="66" height="16" viewBox="0 0 66 16" aria-hidden="true"><path d="M1 13H14V3H20V13H30V3H36V13H46V3H52V13H65" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+        </h3>
+        <p data-l="es">Dos capibaras de peluche con ESP32 y wifi. Al tocar una, la otra vibra tres veces. Si está desconectada, recibe el último toque al recuperar la conexión.</p>
+        <p data-l="en">Two capybara plush toys, each with a Wi-Fi–enabled ESP32. Touch one and the other vibrates three times. If it’s offline, it gets the last tap when it reconnects.</p>
+      </article>
     </section>
 
     <section id="contacto" class="contact block">
